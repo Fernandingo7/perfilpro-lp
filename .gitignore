@@ -1,1 +1,5 @@
 .vercel
+server.log
+server.pid
+figma-reference/
+sec-*.png
