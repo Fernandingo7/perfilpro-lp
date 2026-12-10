@@ -90,8 +90,9 @@
     .carousel-wrap{position:relative;max-width:1280px;margin:0 auto}
     .carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 24px 30px;scrollbar-width:none;scroll-behavior:smooth}
     .carousel::-webkit-scrollbar{display:none}
-    .carousel-slide{flex:0 0 190px;height:290px;border-radius:6px;scroll-snap-align:start;overflow:hidden;background:#d5d5d2 center/cover no-repeat;position:relative;display:flex;align-items:flex-end;justify-content:center;color:#888;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
-    .carousel-slide img{width:100%;height:100%;object-fit:cover}
+    .carousel-slide{flex:0 0 auto;height:300px;border-radius:8px;scroll-snap-align:start;overflow:hidden;background:#fff;position:relative;display:block;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .carousel-slide img{height:100%;width:auto;display:block;background:#fff}
+    .carousel-slide a{display:block;height:100%}
     .carousel-slide .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#888;font-size:12px;letter-spacing:.5px}
     .carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.06);box-shadow:0 4px 14px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:3;color:var(--teal-dark);font-size:20px;transition:all .2s}
     .carousel-arrow:hover{background:var(--teal);color:#fff;transform:translateY(-50%) scale(1.05)}
@@ -256,7 +257,7 @@
       .seal-inner{width:140px;height:140px;font-size:70px}
       .price-card{padding:32px 24px}
       .price-card .big-price{font-size:42px}
-      .testimonial-card{flex:0 0 150px;height:230px}
+      .carousel-slide{height:240px}
     }
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
@@ -321,23 +322,17 @@
   <div class="carousel-wrap">
     <button class="carousel-arrow carousel-prev" data-carousel="c1" aria-label="Anterior">‹</button>
     <div class="carousel" id="c1" data-carousel>
-      <div class="carousel-slide"><span class="ph">Depoimento 1</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 2</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 3</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 4</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 5</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 6</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 7</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 8</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 9</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 10</span></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-01.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-01.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-02.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-02.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-03.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-03.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-04.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-04.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-05.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-05.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-06.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-06.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
     </div>
     <button class="carousel-arrow carousel-next" data-carousel="c1" aria-label="Próximo">›</button>
   </div>
   <div class="dots" data-dots="c1">
-    <span class="dot active" data-idx="0"></span><span class="dot" data-idx="1"></span><span class="dot" data-idx="2"></span>
-    <span class="dot" data-idx="3"></span><span class="dot" data-idx="4"></span><span class="dot" data-idx="5"></span>
-    <span class="dot" data-idx="6"></span><span class="dot" data-idx="7"></span><span class="dot" data-idx="8"></span><span class="dot" data-idx="9"></span>
+    <span class="dot active" data-idx="0"></span><span class="dot" data-idx="1"></span><span class="dot" data-idx="2"></span><span class="dot" data-idx="3"></span><span class="dot" data-idx="4"></span><span class="dot" data-idx="5"></span>
   </div>
   <a href="https://pay.hub.la/iyj6tLGMNeuKUmxbISq1" class="btn-cta">QUERO SER A PRÓXIMA</a>
 </section>
@@ -543,23 +538,16 @@
   <div class="carousel-wrap">
     <button class="carousel-arrow carousel-prev" data-carousel="c2" aria-label="Anterior">‹</button>
     <div class="carousel" id="c2" data-carousel>
-      <div class="carousel-slide"><span class="ph">Depoimento 1</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 2</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 3</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 4</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 5</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 6</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 7</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 8</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 9</span></div>
-      <div class="carousel-slide"><span class="ph">Depoimento 10</span></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-07.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-07.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-08.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-08.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-09.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-09.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-10.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-10.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
+      <div class="carousel-slide"><a href="assets/depoimentos/dep-11.jpg" target="_blank" rel="noopener"><img src="assets/depoimentos/dep-11.jpg" alt="Depoimento de aluna" loading="lazy"></a></div>
     </div>
     <button class="carousel-arrow carousel-next" data-carousel="c2" aria-label="Próximo">›</button>
   </div>
   <div class="dots" data-dots="c2">
-    <span class="dot active" data-idx="0"></span><span class="dot" data-idx="1"></span><span class="dot" data-idx="2"></span>
-    <span class="dot" data-idx="3"></span><span class="dot" data-idx="4"></span><span class="dot" data-idx="5"></span>
-    <span class="dot" data-idx="6"></span><span class="dot" data-idx="7"></span><span class="dot" data-idx="8"></span><span class="dot" data-idx="9"></span>
+    <span class="dot active" data-idx="0"></span><span class="dot" data-idx="1"></span><span class="dot" data-idx="2"></span><span class="dot" data-idx="3"></span><span class="dot" data-idx="4"></span>
   </div>
 </section>
 
