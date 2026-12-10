@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMC — Projeto Meu Consultório</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html{scroll-behavior:smooth}
+    *{box-sizing:border-box}
+    body{margin:0;background:#fff;font-family:'Space Grotesk',sans-serif;color:#111;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none;touch-action:manipulation}
+    summary{list-style:none}summary::-webkit-details-marker{display:none}
+    details[open] .faq-plus{transform:rotate(45deg)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:filter 200ms ease,transform 200ms ease;position:relative;overflow:hidden}
+    .btn::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(105deg,transparent 20%,rgba(255,255,255,0.35) 50%,transparent 80%);animation:shine 2.8s ease-in-out infinite;pointer-events:none}
+    @keyframes shine{0%{left:-100%}40%,100%{left:160%}}
+    .btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+    .btn:active{filter:brightness(0.95);transform:translateY(0)}
+    .teal-bg{background:#1A9B8E}
+    .teal-text{color:#1A9B8E}
+    .light-teal-bg{background:#E8F5F3}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.btn{transition:none}}
+    @media(max-width:720px){
+      header[data-screen-label="Hero"] > div{flex-direction:column;padding-top:0;gap:24px;}
+      .hero-col-right{display:flex!important;order:-1;padding-bottom:0;}
+      .hero-col-right img{border-radius:0;}
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+
+<!-- HEADER/NAVIGATION -->
+<header style="background:#fff;border-bottom:1px solid #EBEBEB;padding:20px 0;position:sticky;top:0;z-index:100;">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;">
+    <div style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1A9B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 23H2v-7a4 4 0 0 1 4-4h1m6.236-9A6.001 6.001 0 0 0 5 10c0 1.657.895 3.108 2.236 3.9M15 13c2.21 0 4-1.79 4-4s-1.79-4-4-4"/></svg>
+      <span class="teal-text">PMC</span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section data-screen-label="Hero" style="background:#fff;border-bottom:1px solid #EBEBEB;overflow:hidden;">
+  <div style="max-width:1160px;margin:0 auto;padding:60px 24px;display:flex;align-items:center;gap:40px;">
+
+    <!-- COLUNA ESQUERDA -->
+    <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:24px;">
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div style="display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#1A9B8E;">
+          <span style="display:block;width:8px;height:8px;border-radius:50%;background:#1A9B8E;"></span>
+          Transforme seu consultório
+        </div>
+
+        <h1 style="margin:0;font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.1;letter-spacing:-0.025em;color:#111;">Sua estratégia de marketing para atrair mais pacientes</h1>
+
+        <p style="margin:0;font-size:clamp(15px,1.3vw,18px);line-height:1.6;color:#666;">Aprenda os segredos que os consultórios de sucesso usam para encher sua agenda com pacientes de verdade. Sistema comprovado que já ajudou centenas de profissionais de saúde.</p>
+      </div>
+
+      <!-- CTA HERO -->
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <a href="#pricing" style="gap:10px;padding:16px 32px;border-radius:8px;font-size:15px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#fff;text-align:center;line-height:1.3;background:#1A9B8E;display:inline-flex;align-items:center;justify-content:center;width:fit-content;" class="btn">
+          Garantir minha vaga →
+        </a>
+        <p style="margin:0;font-size:12px;color:#aaa;display:flex;align-items:center;gap:5px;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Pagamento 100% seguro · 7 dias de garantia
+        </p>
+      </div>
+
+    </div>
+
+    <!-- COLUNA DIREITA -->
+    <div style="flex:1;min-width:0;display:flex;align-items:center;justify-content:center;" class="hero-col-right">
+      <div style="width:100%;aspect-ratio:1;background:linear-gradient(135deg,#E8F5F3,#D0EAE5);border-radius:16px;display:flex;align-items:center;justify-content:center;color:#1A9B8E;font-size:48px;font-weight:700;">
+        PMC
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROBLEMA / JORNADA -->
+<section style="background:#F7F7F7;padding:60px 24px;">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:48px;">
+
+    <div style="text-align:center;max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:16px;">
+      <h2 style="margin:0;font-size:clamp(28px,3.5vw,42px);font-weight:700;line-height:1.2;color:#111;">Seu consultório merece estar lotado de pacientes</h2>
+      <p style="margin:0;font-size:16px;line-height:1.6;color:#666;">Mas sem a estratégia correta, você está deixando dinheiro na mesa. Conheça as 3 etapas críticas:</p>
+    </div>
+
+    <!-- ETAPAS -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
+
+      <!-- ETAPA 01 -->
+      <div style="background:#fff;border:1px solid #EBEBEB;border-top:3px solid #1A9B8E;border-radius:12px;padding:32px 24px;display:flex;flex-direction:column;gap:16px;text-align:center;">
+        <div style="width:48px;height:48px;border-radius:12px;background:#E8F5F3;border:1px solid #1A9B8E;display:flex;align-items:center;justify-content:center;margin:0 auto;">
+          <span style="font-size:24px;font-weight:700;color:#1A9B8E;">1</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A9B8E;">Etapa 01</div>
+          <h3 style="margin:0;font-size:18px;font-weight:700;color:#111;">Criar Presença Online</h3>
+        </div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#666;">Construir uma imagem profissional que gere confiança e credibilidade com seus potenciais pacientes.</p>
+      </div>
+
+      <!-- ETAPA 02 -->
+      <div style="background:#fff;border:1px solid #EBEBEB;border-top:3px solid #1A9B8E;border-radius:12px;padding:32px 24px;display:flex;flex-direction:column;gap:16px;text-align:center;">
+        <div style="width:48px;height:48px;border-radius:12px;background:#E8F5F3;border:1px solid #1A9B8E;display:flex;align-items:center;justify-content:center;margin:0 auto;">
+          <span style="font-size:24px;font-weight:700;color:#1A9B8E;">2</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A9B8E;">Etapa 02</div>
+          <h3 style="margin:0;font-size:18px;font-weight:700;color:#111;">Atrair seu Público</h3>
+        </div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#666;">Estratégias comprovadas para colocar seu consultório em frente aos pacientes que realmente precisam dos seus serviços.</p>
+      </div>
+
+      <!-- ETAPA 03 -->
+      <div style="background:#fff;border:1px solid #EBEBEB;border-top:3px solid #1A9B8E;border-radius:12px;padding:32px 24px;display:flex;flex-direction:column;gap:16px;text-align:center;">
+        <div style="width:48px;height:48px;border-radius:12px;background:#E8F5F3;border:1px solid #1A9B8E;display:flex;align-items:center;justify-content:center;margin:0 auto;">
+          <span style="font-size:24px;font-weight:700;color:#1A9B8E;">3</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A9B8E;">Etapa 03</div>
+          <h3 style="margin:0;font-size:18px;font-weight:700;color:#111;">Converter em Pacientes</h3>
+        </div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#666;">Técnicas de conversão que transformam interesse em agendamentos reais e pacientes frequentes.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section style="background:#fff;padding:60px 24px;">
+  <div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+
+    <div style="display:flex;flex-direction:column;gap:32px;">
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <h2 style="margin:0;font-size:clamp(28px,3.5vw,42px);font-weight:700;line-height:1.2;color:#111;">O que você vai aprender no PMC</h2>
+        <p style="margin:0;font-size:16px;line-height:1.6;color:#666;">Mais de 50 aulas práticas e estratégias que você pode implementar IMEDIATAMENTE em seu consultório.</p>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+
+        <div style="display:flex;gap:12px;">
+          <div style="width:24px;height:24px;border-radius:50%;background:#1A9B8E;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:14px;font-weight:700;">✓</div>
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:16px;font-weight:700;color:#111;">Estratégia de Presença Online</h3>
+            <p style="margin:0;font-size:14px;color:#666;line-height:1.5;">Como criar uma marca pessoal que inspire confiança e autoridade</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;">
+          <div style="width:24px;height:24px;border-radius:50%;background:#1A9B8E;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:14px;font-weight:700;">✓</div>
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:16px;font-weight:700;color:#111;">Marketing Digital Prático</h3>
+            <p style="margin:0;font-size:14px;color:#666;line-height:1.5;">Táticas reais que funcionam sem gastar fortunas em publicidade</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;">
+          <div style="width:24px;height:24px;border-radius:50%;background:#1A9B8E;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:14px;font-weight:700;">✓</div>
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:16px;font-weight:700;color:#111;">Gestão de Agenda e Atendimento</h3>
+            <p style="margin:0;font-size:14px;color:#666;line-height:1.5;">Sistemas para nunca mais perder um paciente por desorganização</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;">
+          <div style="width:24px;height:24px;border-radius:50%;background:#1A9B8E;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:14px;font-weight:700;">✓</div>
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:16px;font-weight:700;color:#111;">Fidelização e Referências</h3>
+            <p style="margin:0;font-size:14px;color:#666;line-height:1.5;">Como fazer seus pacientes indicarem você como sua primeira opção</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div style="background:#E8F5F3;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:24px;">
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div style="font-size:14px;font-weight:600;color:#1A9B8E;letter-spacing:0.06em;text-transform:uppercase;">Incluso no programa:</div>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;">
+          <li style="display:flex;gap:8px;font-size:14px;color:#333;">
+            <span style="color:#1A9B8E;font-weight:700;">•</span>
+            <span>50+ aulas em vídeo</span>
+          </li>
+          <li style="display:flex;gap:8px;font-size:14px;color:#333;">
+            <span style="color:#1A9B8E;font-weight:700;">•</span>
+            <span>Templates prontos para usar</span>
+          </li>
+          <li style="display:flex;gap:8px;font-size:14px;color:#333;">
+            <span style="color:#1A9B8E;font-weight:700;">•</span>
+            <span>Acesso à comunidade privada</span>
+          </li>
+          <li style="display:flex;gap:8px;font-size:14px;color:#333;">
+            <span style="color:#1A9B8E;font-weight:700;">•</span>
+            <span>Suporte por 90 dias</span>
+          </li>
+          <li style="display:flex;gap:8px;font-size:14px;color:#333;">
+            <span style="color:#1A9B8E;font-weight:700;">•</span>
+            <span>Atualizações de por vida</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PREÇOS -->
+<section id="pricing" style="background:#1A9B8E;padding:60px 24px;color:#fff;">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:40px;text-align:center;">
+
+    <div style="display:flex;flex-direction:column;gap:16px;">
+      <h2 style="margin:0;font-size:clamp(28px,3.5vw,42px);font-weight:700;line-height:1.2;">Começar é mais acessível do que você imagina</h2>
+      <p style="margin:0;font-size:16px;line-height:1.6;opacity:0.95;">De R$2.000 por apenas:</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
+
+      <!-- OPÇÃO À VISTA -->
+      <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:12px;padding:32px 24px;display:flex;flex-direction:column;gap:24px;text-align:center;">
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;opacity:0.8;">À Vista</div>
+          <div style="font-size:48px;font-weight:700;">R$1.297</div>
+          <div style="font-size:13px;opacity:0.8;">pagamento único</div>
+        </div>
+        <a href="#" style="gap:10px;padding:14px 24px;border-radius:8px;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1A9B8E;text-align:center;line-height:1.3;background:#fff;display:inline-flex;align-items:center;justify-content:center;" class="btn">
+          Começar Agora
+        </a>
+      </div>
+
+      <!-- OPÇÃO PARCELADA -->
+      <div style="background:rgba(255,255,255,0.15);border:2px solid #fff;border-radius:12px;padding:32px 24px;display:flex;flex-direction:column;gap:24px;text-align:center;position:relative;">
+        <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#FFD700;color:#1A9B8E;padding:4px 12px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Mais Popular</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;opacity:0.8;">12x sem juros</div>
+          <div style="font-size:48px;font-weight:700;">R$108</div>
+          <div style="font-size:13px;opacity:0.8;">por mês</div>
+        </div>
+        <a href="#" style="gap:10px;padding:14px 24px;border-radius:8px;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1A9B8E;text-align:center;line-height:1.3;background:#fff;display:inline-flex;align-items:center;justify-content:center;" class="btn">
+          Começar Agora
+        </a>
+      </div>
+
+    </div>
+
+    <p style="margin:0;font-size:14px;opacity:0.8;max-width:600px;">Garantia de 7 dias: Se não gostar, devolvemos 100% do seu dinheiro. Sem perguntas, sem complicações.</p>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#F7F7F7;padding:60px 24px;">
+  <div style="max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:32px;">
+
+    <div style="text-align:center;display:flex;flex-direction:column;gap:12px;">
+      <h2 style="margin:0;font-size:clamp(28px,3.5vw,42px);font-weight:700;line-height:1.2;color:#111;">Perguntas Frequentes</h2>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+
+      <details style="background:#fff;border:1px solid #EBEBEB;border-radius:8px;padding:0;overflow:hidden;">
+        <summary style="padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#111;">
+          Quanto tempo leva para ver resultados?
+          <span class="faq-plus" style="display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;color:#1A9B8E;transition:transform 200ms ease;">+</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:#666;line-height:1.6;">
+          A maioria dos alunos começa a notar diferenças em 30 dias. Isso depende de como você implementar as estratégias do programa. Temos exemplos de alunos que triplicaram sua agenda em 90 dias.
+        </div>
+      </details>
+
+      <details style="background:#fff;border:1px solid #EBEBEB;border-radius:8px;padding:0;overflow:hidden;">
+        <summary style="padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#111;">
+          Posso assistir as aulas no meu próprio ritmo?
+          <span class="faq-plus" style="display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;color:#1A9B8E;transition:transform 200ms ease;">+</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:#666;line-height:1.6;">
+          Sim! Todas as aulas ficam gravadas e você pode assistir quantas vezes quiser. Acesso vitalício ao conteúdo.
+        </div>
+      </details>
+
+      <details style="background:#fff;border:1px solid #EBEBEB;border-radius:8px;padding:0;overflow:hidden;">
+        <summary style="padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#111;">
+          Qual é a garantia?
+          <span class="faq-plus" style="display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;color:#1A9B8E;transition:transform 200ms ease;">+</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:#666;line-height:1.6;">
+          Garantia de 7 dias. Se dentro de uma semana você achar que não é para você, devolvemos 100% do seu investimento, sem perguntas.
+        </div>
+      </details>
+
+      <details style="background:#fff;border:1px solid #EBEBEB;border-radius:8px;padding:0;overflow:hidden;">
+        <summary style="padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#111;">
+          Como funciona o suporte?
+          <span class="faq-plus" style="display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;color:#1A9B8E;transition:transform 200ms ease;">+</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:#666;line-height:1.6;">
+          Você terá acesso a uma comunidade privada onde pode tirar dúvidas e compartilhar resultados com outros profissionais. Suporte por 90 dias via e-mail.
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CTA FINAL -->
+<footer style="background:#1A9B8E;padding:60px 24px;color:#fff;text-align:center;">
+  <div style="max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:24px;">
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <h2 style="margin:0;font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1.2;">Pronto para transformar seu consultório?</h2>
+      <p style="margin:0;font-size:15px;line-height:1.6;opacity:0.95;">Junte-se a centenas de profissionais de saúde que já aumentaram sua receita com as estratégias do PMC.</p>
+    </div>
+
+    <a href="#" style="gap:10px;padding:16px 32px;border-radius:8px;font-size:15px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1A9B8E;text-align:center;line-height:1.3;background:#fff;display:inline-flex;align-items:center;justify-content:center;width:fit-content;margin:0 auto;" class="btn">
+      Garantir minha vaga →
+    </a>
+
+    <p style="margin:0;font-size:12px;opacity:0.8;">© 2024 Projeto Meu Consultório. Todos os direitos reservados.</p>
+
+  </div>
+</footer>
+
+</body>
+</html>
